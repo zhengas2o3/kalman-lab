@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kalman-lab"
+version = "0.1.0"
+description = "Zero-dependency Kalman filter toolkit: linear KF, RTS smoother and EKF with a CLI"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ruizhao Zheng" }]
+keywords = ["kalman-filter", "ekf", "smoother", "state-estimation", "tracking"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = []
+
+[project.scripts]
+kalman-lab = "kalman_lab.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/zhengas2o3/kalman-lab"
+
+[tool.setuptools.packages.find]
+include = ["kalman_lab*"]
